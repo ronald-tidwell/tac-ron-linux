@@ -1,0 +1,22 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Type=Application
+Name=Wrs Outlook
+MimeType=x-scheme-handler/mailto;x-scheme-handler/microsoft-edge;
+Exec=/opt/microsoft/msedge/microsoft-edge "--profile-directory=Profile 1" --app-id=pkooggnaalmfkidjmlhoelhdllpphaga --app-url=https://outlook.office365.com/mail/ %U
+Icon=WrsOutlook
+StartupWMClass=msedge-_pkooggnaalmfkidjmlhoelhdllpphaga-Profile_1
+Actions=New-event;New-message;Open-calendar
+
+[Desktop Action New-event]
+Name=New event
+Exec=/opt/microsoft/msedge/microsoft-edge "--profile-directory=Profile 1" --app-id=pkooggnaalmfkidjmlhoelhdllpphaga --app-url=https://outlook.office365.com/mail/ --app-launch-url-for-shortcuts-menu-item=https://outlook.office365.com/calendar/deeplink/compose
+
+[Desktop Action New-message]
+Name=New message
+Exec=/opt/microsoft/msedge/microsoft-edge "--profile-directory=Profile 1" --app-id=pkooggnaalmfkidjmlhoelhdllpphaga --app-url=https://outlook.office365.com/mail/ --app-launch-url-for-shortcuts-menu-item=https://outlook.office365.com/mail/deeplink/compose
+
+[Desktop Action Open-calendar]
+Name=Open calendar
+Exec=/opt/microsoft/msedge/microsoft-edge "--profile-directory=Profile 1" --app-id=pkooggnaalmfkidjmlhoelhdllpphaga --app-url=https://outlook.office365.com/mail/ --app-launch-url-for-shortcuts-menu-item=https://outlook.office365.com/calendar

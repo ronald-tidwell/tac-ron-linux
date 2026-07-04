@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=TAC Edge
+GenericName=Web Browser
+Comment=Open Microsoft Edge in the True Alliance Consulting profile
+Exec=/opt/microsoft/msedge/microsoft-edge --user-data-dir=/home/ron/.config/microsoft-edge-tac --class=TacEdge %U
+Icon=TacEdge
+Terminal=false
+StartupNotify=true
+StartupWMClass=TacEdge
+Categories=Network;WebBrowser;
+MimeType=text/html;text/xml;application/xhtml+xml;x-scheme-handler/http;x-scheme-handler/https;

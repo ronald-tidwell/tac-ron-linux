@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Type=Application
+Name=WRS Teams
+MimeType=x-scheme-handler/web+msteams;x-scheme-handler/microsoft-edge;
+Exec=/opt/microsoft/msedge/microsoft-edge "--profile-directory=Profile 1" --app-id=ompifgpmddkgmclendfeacglnodjjndh "--app-url=https://teams.cloud.microsoft/?clientType=pwa" %U
+Icon=WrsTeams
+StartupWMClass=msedge-_ompifgpmddkgmclendfeacglnodjjndh-Profile_1

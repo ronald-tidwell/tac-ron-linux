@@ -1,0 +1,4 @@
+# Ignore any local scratch / backups the scripts may produce
+*.bak
+*.tmp
+backups/

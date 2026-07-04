@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=WRS Edge
+GenericName=Web Browser
+Comment=Open Microsoft Edge in the WRS profile
+Exec=/opt/microsoft/msedge/microsoft-edge --user-data-dir=/home/ron/.config/microsoft-edge-wrs --class=WrsEdge %U
+Icon=WrsEdge
+Terminal=false
+StartupNotify=true
+StartupWMClass=WrsEdge
+Categories=Network;WebBrowser;
+MimeType=text/html;text/xml;application/xhtml+xml;x-scheme-handler/http;x-scheme-handler/https;
